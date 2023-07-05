@@ -14,6 +14,8 @@ Use the Studio 5000 Smart Object Configurator common installer to install Studio
 
 dhfdhkfjdhdfkhf
 
+![hello](3.jpg)
+
 ***
 
 ### To install base code 
