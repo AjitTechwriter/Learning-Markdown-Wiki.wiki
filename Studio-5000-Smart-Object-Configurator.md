@@ -18,6 +18,7 @@ dhfdhkfjdhdfkhf
 
 ### To install base code 
 1. Double-click an .acd project file.
+
 2. In Studio 5000 Logix Designer, select Tools > Studio 5000 Smart Object Configurator.
 If the project includes FactoryTalk Smart Object base code, Studio 5000 Smart Object Configurator launches with the FactoryTalk Smart Object information model.
 3. If FactoryTalk Smart Object base code is not in the project, install the FactoryTalk Smart Object base code.
