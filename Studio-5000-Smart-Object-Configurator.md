@@ -1,12 +1,19 @@
-About Studio 5000 Smart Object Configurator## 
+## About Studio 5000 Smart Object Configurator## 
+
 Studio 5000 Smart Object Configurator gathers metrics on specific data by bundling the data and delivering it to higher-level systems for processing.
 Use Studio 5000 Smart Object Configurator to:
 * Turn existing Logix tags into FactoryTalk Smart Object instances by extending existing base Logix tags with an additional set of user-defined configuration properties.
 * Organize FactoryTalk Smart Object instances into information models and define synchronous data collection based on the model hierarchy.
 ## Install Smart Object Configurator
+
 Use the Studio 5000 Smart Object Configurator common installer to install Studio 5000 Smart Object Configurator.
-Install base code## 
-To install base code### 
+
+## Install base code## 
+dhfdhkfjdhdfkhf
+
+***
+
+### To install base code 
 1. Double-click an .acd project file.
 2. In Studio 5000 Logix Designer, select Tools > Studio 5000 Smart Object Configurator.
 If the project includes FactoryTalk Smart Object base code, Studio 5000 Smart Object Configurator launches with the FactoryTalk Smart Object information model.
