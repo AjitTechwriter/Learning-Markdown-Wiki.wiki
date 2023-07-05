@@ -14,7 +14,7 @@ Use the Studio 5000 Smart Object Configurator common installer to install Studio
 
 dhfdhkfjdhdfkhf
 
-![hello](3.jpg)
+![Hello](https://github.com/AjitTechwriter/Learning-Markdown-Wiki/tree/d9589e9cb26596ca7d8fd34ce6c98a3580f0427d/3.jpg)
 
 ***
 
@@ -30,5 +30,4 @@ If the project includes FactoryTalk Smart Object base code, Studio 5000 Smart Ob
 |a|b|c|d|
 
 [ajit.singh.techwriter@gmail.com](mailto:ajit.singh.techwriter@gmail)
-
 ***
