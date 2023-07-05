@@ -27,5 +27,6 @@ If the project includes FactoryTalk Smart Object base code, Studio 5000 Smart Ob
 |---|---|---|---|
 |a|b|c|d|
 
+[ajit.singh.techwriter@gmail.com](mailto:ajit.singh.techwriter@gmail)
 
 ***
